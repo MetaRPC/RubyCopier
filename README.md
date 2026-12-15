@@ -4,6 +4,15 @@ Authenticate, configure a master–follower relationship, inspect its state, pau
 
 **[Documentation](https://metarpc.github.io/RubyCopier/) · [Quickstart](https://metarpc.github.io/RubyCopier/quickstart/) · [Authentication](https://metarpc.github.io/RubyCopier/authentication/) · [API reference](https://metarpc.github.io/RubyCopier/reference/)**
 
+**Check access before copying.** [List your copiers with Ruby](https://mrpc.pro/sdks/ruby?lang=en&utm_source=github&utm_medium=referral&utm_campaign=sdk_quickstarts&utm_content=rubycopier_en#copier) using a server-side API key. An empty list can be valid. This example does not start copying or submit orders.
+
+<details>
+<summary>Read-only guide in 16 languages</summary>
+
+[English](https://mrpc.pro/sdks/ruby?lang=en&utm_source=github&utm_medium=referral&utm_campaign=sdk_quickstarts&utm_content=rubycopier_en#copier) · [Русский](https://mrpc.pro/sdks/ruby?lang=ru&utm_source=github&utm_medium=referral&utm_campaign=sdk_quickstarts&utm_content=rubycopier_ru#copier) · [中文](https://mrpc.pro/sdks/ruby?lang=zh&utm_source=github&utm_medium=referral&utm_campaign=sdk_quickstarts&utm_content=rubycopier_zh#copier) · [日本語](https://mrpc.pro/sdks/ruby?lang=ja&utm_source=github&utm_medium=referral&utm_campaign=sdk_quickstarts&utm_content=rubycopier_ja#copier) · [한국어](https://mrpc.pro/sdks/ruby?lang=ko&utm_source=github&utm_medium=referral&utm_campaign=sdk_quickstarts&utm_content=rubycopier_ko#copier) · [Español](https://mrpc.pro/sdks/ruby?lang=es&utm_source=github&utm_medium=referral&utm_campaign=sdk_quickstarts&utm_content=rubycopier_es#copier) · [हिन्दी](https://mrpc.pro/sdks/ruby?lang=hi&utm_source=github&utm_medium=referral&utm_campaign=sdk_quickstarts&utm_content=rubycopier_hi#copier) · [Français](https://mrpc.pro/sdks/ruby?lang=fr&utm_source=github&utm_medium=referral&utm_campaign=sdk_quickstarts&utm_content=rubycopier_fr#copier) · [العربية](https://mrpc.pro/sdks/ruby?lang=ar&utm_source=github&utm_medium=referral&utm_campaign=sdk_quickstarts&utm_content=rubycopier_ar#copier) · [Português](https://mrpc.pro/sdks/ruby?lang=pt&utm_source=github&utm_medium=referral&utm_campaign=sdk_quickstarts&utm_content=rubycopier_pt#copier) · [ไทย](https://mrpc.pro/sdks/ruby?lang=th&utm_source=github&utm_medium=referral&utm_campaign=sdk_quickstarts&utm_content=rubycopier_th#copier) · [বাংলা](https://mrpc.pro/sdks/ruby?lang=bn&utm_source=github&utm_medium=referral&utm_campaign=sdk_quickstarts&utm_content=rubycopier_bn#copier) · [اردو](https://mrpc.pro/sdks/ruby?lang=ur&utm_source=github&utm_medium=referral&utm_campaign=sdk_quickstarts&utm_content=rubycopier_ur#copier) · [Tiếng Việt](https://mrpc.pro/sdks/ruby?lang=vi&utm_source=github&utm_medium=referral&utm_campaign=sdk_quickstarts&utm_content=rubycopier_vi#copier) · [Türkçe](https://mrpc.pro/sdks/ruby?lang=tr&utm_source=github&utm_medium=referral&utm_campaign=sdk_quickstarts&utm_content=rubycopier_tr#copier) · [Bahasa Indonesia](https://mrpc.pro/sdks/ruby?lang=id&utm_source=github&utm_medium=referral&utm_campaign=sdk_quickstarts&utm_content=rubycopier_id#copier)
+
+</details>
+
 ## Install from source
 
 Requires Ruby 3.1+ and Bundler.
